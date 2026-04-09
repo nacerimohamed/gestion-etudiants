@@ -95,6 +95,5 @@ DELETE /api/etudiants/:id
 
 ```
 PORT=3000
-MONGODB_URI=mongodb://localhost:27017
-DB_NAME=ecole
+MONGO_URI=vos_identifiants_mongodb
 ```
